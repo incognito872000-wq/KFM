@@ -1,19 +1,6 @@
+
 plugins {
-    id("com.android.application")
-    id("org.jetbrains.kotlin.android")
+    id("com.android.application") version "8.7.3" apply false
+    id("org.jetbrains.kotlin.android") version "2.0.21" apply false
 }
-android {
-    namespace = "com.kabanfootball.manager"
-    compileSdk = 35
-    defaultConfig {
-        applicationId = "com.kabanfootball.manager"
-        minSdk = 23
-        targetSdk = 35
-        versionCode = 1
-        versionName = "5.0.0-alpha.1"
-    }
-}
-dependencies {
-    implementation("androidx.webkit:webkit:1.12.1")
-    implementation("androidx.activity:activity-ktx:1.9.3")
-}
+
